@@ -1,0 +1,12 @@
+name: shiny_app
+title: shiny_app
+username: fatoumata08
+account: fatoumata08
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17489028
+bundleId: 12106314
+url: https://fatoumata08.shinyapps.io/shiny_app/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
